@@ -20,9 +20,6 @@ https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-tennis&p=va
 #EXTINF:-1 tvg-id="Sky Sport Basket" tvg-name="Sky Sport Basket" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-nba-it.png" group-title="Italy",Sky Sport Basket
 #EXTVLCOPT:network-caching=10000
 https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-basket&p=vavoo
-#EXTINF:-1 tvg-id="Sky Sport Serie A" tvg-name="Sky Sport Serie A" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-serie-a-it.png" group-title="Italy",Sky Sport Serie A
-#EXTVLCOPT:network-caching=10000
-https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-serie-a&p=vavoo
 #EXTINF:-1 tvg-id="Sky Sport Arena" tvg-name="Sky Sport Arena" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-arena-it.png" group-title="Italy",Sky Sport Arena
 #EXTVLCOPT:network-caching=10000
 https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-arena&p=vavoo

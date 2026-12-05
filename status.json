@@ -1,9 +1,9 @@
 {
   "summary": {
-    "channels_total": 16,
-    "channels_enabled": 16,
-    "streams_total": 16,
-    "streams_generated": 16,
+    "channels_total": 15,
+    "channels_enabled": 15,
+    "streams_total": 15,
+    "streams_generated": 15,
     "streams_failed": 0
   },
   "channels": {
@@ -95,19 +95,6 @@
           "source_url_configured": false,
           "status": "resolved",
           "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-basket&p=vavoo"
-        }
-      ]
-    },
-    "Sky Sport Serie A": {
-      "enabled": true,
-      "streams": [
-        {
-          "name": "Vavoo",
-          "provider": "vavoo",
-          "priority": 1,
-          "source_url_configured": false,
-          "status": "resolved",
-          "url": "https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-serie-a&p=vavoo"
         }
       ]
     },
